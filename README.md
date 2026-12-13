@@ -7,7 +7,7 @@ normalisation des données pour un tableau de bord Power BI, et rapport PowerPoi
 > Reconstruction propre, pour présentation, d'un projet réalisé pour l'entreprise de mon père.
 > Les marques, sources et données de la démo sont **fictives**.
 
-**Page interactive de l'architecture :** [`docs/index.html`](docs/index.html)
+**Site de présentation :** https://veille-multi-agents-yacine.netlify.app (source : [`docs/index.html`](docs/index.html))
 
 ---
 
