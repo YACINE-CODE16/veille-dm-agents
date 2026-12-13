@@ -371,6 +371,40 @@ footer.f a{color:var(--son);text-decoration:none}
 </div>
 </section>
 
+<style>
+.archs{padding:120px 20px;text-align:center;background:#000}
+.ad{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0;align-items:center;margin:50px auto 0;max-width:1180px;text-align:left}
+@media(max-width:820px){.ad{grid-template-columns:minmax(0,1fr)}}
+.ac{display:flex;align-items:center}
+.ac:last-child .aln{display:none}
+@media(max-width:820px){.ac{flex-direction:column}.ac .aln{width:2px;height:34px;margin:0 auto}.ac .aln::after{animation-name:flowv!important}}
+.ast{flex:1;display:flex;flex-direction:column;gap:8px}
+.ast h4{margin:0 0 2px;font:600 13px Inter,sans-serif;color:#8e8e93;text-transform:none}
+.an{background:#1c1c1e;border-radius:14px;padding:11px 13px;font-weight:600;font-size:15px;border:1.5px solid transparent}
+.an span{display:block;font-weight:400;font-size:13px;color:#8e8e93;margin-top:2px}
+.an.o{border-color:var(--opus)}.an.o span{color:#ff8a66}
+.an.s{border-color:var(--son)}.an.s span{color:#5eb0ff}
+.an.p{border:1.5px dashed #636366;background:transparent}
+.an.p::after{content:"proposé";display:inline-block;margin-top:6px;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#2c2c2e;color:#c7c7cc}
+.aln{width:34px;flex:none;height:2px;background:#3a3a3c;position:relative;overflow:hidden}
+.aln::after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#fff;top:-3px;left:-8px;animation:flowh 2.2s linear infinite}
+.how{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:44px auto 0;max-width:900px}
+.how span{background:#1c1c1e;border-radius:999px;padding:9px 16px;font-size:14.5px;color:#e5e5ea}
+.how span b{color:#8e8e93;font-weight:600;margin-right:6px}
+.aleg{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:26px;font-size:13px;color:#8e8e93}
+.aleg i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid}
+</style>
+<section class="archs" id="architectures">
+<div class="w">
+<h2 class="rv">Les architectures.<br><span>Projet par projet.</span></h2>
+<div class="seg" role="group" aria-label="Choisir un projet" id="aseg"><button aria-pressed="true" data-a="veille">Veille</button><button aria-pressed="false" data-a="fieldz">FieldZ</button><button aria-pressed="false" data-a="ligue">Ligue de tennis</button></div>
+<p class="sub" id="asub" style="font-size:19px"></p>
+<div class="ad" id="ad"></div>
+<div class="aleg"><span><i style="border-color:var(--opus)"></i>Opus</span><span><i style="border-color:var(--son)"></i>Sonnet / agent IA</span><span><i style="border-color:#636366;border-style:dashed"></i>Proposé, pas encore en place</span></div>
+<div class="how" id="how"></div>
+</div>
+</section>
+
 <footer class="f">Yacine Allam · <a href="https://github.com/YACINE-CODE16/veille-dm-agents">Code de la veille sur GitHub</a></footer>
 
 <script>
@@ -462,6 +496,40 @@ const showF=i=>{const f=F[i];tree.querySelectorAll('button').forEach(b=>b.setAtt
 tree.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showF(+b.dataset.i)});
 showF(1);
 
+
+// Architectures par projet
+const A={
+ veille:{sub:'Un serveur, Claude Code, trois agents, du Python.',cols:[
+  ['Déclencheurs',[['Cron','un lundi sur deux'],['Mon père','en langage naturel']]],
+  ['Orchestration',[['Claude Code','Opus · CLAUDE.md','o']]],
+  ['Agents',[['Collecte','Sonnet','s'],['Normalisation','Sonnet','s'],['Rapport','Sonnet','s']]],
+  ['Outils Python',[['schema · sheet','contrats de données'],['normalize · powerbi','nettoyage, historique'],['build_report','PowerPoint']]],
+  ['Sorties',[['Google Sheet','brut'],['Power BI','évolution des gammes'],['PowerPoint','rapport bimensuel']]]],
+  how:[['Écouter','entretien avec mon père'],['Cartographier','7 gestes'],['Prototyper','démo hors ligne'],['Déployer','serveur + cron']]},
+ fieldz:{sub:'Une plateforme de réservation sportive, construite en équipe.',cols:[
+  ['Utilisateurs',[['Joueurs','réservent en ligne'],['Clubs','back-office']]],
+  ['Front',[['React · TypeScript','web responsive']]],
+  ['API',[['Spring Boot','REST · JWT']]],
+  ['Données',[['PostgreSQL','réservations, clubs, joueurs']]],
+  ['IA',[['Agents de code','Claude Code pour les devs','s'],['Prospection des clubs','repérage, relances','p']]]],
+  how:[['Équipe','3 ingénieurs'],['Rythme','sprints de 2 semaines'],['Règle','un owner par sujet'],['Qualité','definition of done'],['Infra','Docker']]},
+ ligue:{sub:'Le site de la ligue et le dépôt des dossiers de licence.',cols:[
+  ['Utilisateurs',[['Licenciés et clubs','déposent leur dossier'],['La ligue','valide']]],
+  ['Web',[['Site institutionnel','mobile, sobre'],['Dépôt des dossiers','5 à 10 PDF par dossier']]],
+  ['Contrôle',[['Vérification des pièces','complet ou manquant','p']]],
+  ['Hébergement',[['VPS en Algérie','données sur place']]],
+  ['Volume',[['~2 000 dossiers','par an']]]],
+  how:[['Écouter','le président et le financier'],['Maquetter','le site sur mobile'],['Choisir','un hébergeur algérien'],['Porter','avec FieldZ']]}
+};
+const showA=k=>{const a=A[k];
+ $('asub').textContent=a.sub;
+ $('ad').style.setProperty('--n',a.cols.length);
+ $('ad').innerHTML=a.cols.map(([h,ns])=>`<div class="ac"><div class="ast"><h4>${h}</h4>${ns.map(([t,d,c])=>`<div class="an ${c||''}">${t}<span>${d}</span></div>`).join('')}</div><div class="aln"></div></div>`).join('');
+ $('how').innerHTML=a.how.map(([b,t])=>`<span><b>${b}</b>${t}</span>`).join('');
+ document.querySelectorAll('#aseg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.a===k)));};
+document.querySelectorAll('#aseg button').forEach(b=>b.addEventListener('click',()=>showA(b.dataset.a)));
+showA('veille');
+
 // Cartographies avant / après
 const maps={
  'm-veille':[['Feuilleter les magazines','ag','Agent · collecte'],['Visiter les sites des fabricants','ag','Agent · collecte'],['Reporter les infos des salons','ag','Agent · collecte'],['Recopier dans un tableau','co','Code · Sheet'],['Comparer les gammes','ag','Agent · normalisation'],['Refaire le PowerPoint','co','Agent + code'],['Lire et décider','hu','Lui']],
@@ -474,7 +542,7 @@ const setMap=(id,after)=>{const m=$(id);m.classList.toggle('after',after);
   document.querySelectorAll(`.seg button[data-m="${id}"]`).forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.v==='1')===after)));};
 Object.keys(maps).forEach(id=>{setMap(id,false);
   const mo=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(()=>setMap(id,true),1600);mo.disconnect()}},{threshold:.5});mo.observe($(id));});
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>setMap(b.dataset.m,b.dataset.v==='1')));
+document.querySelectorAll('.seg button[data-m]').forEach(b=>b.addEventListener('click',()=>setMap(b.dataset.m,b.dataset.v==='1')));
 
 const kp=[['Loan-to-Value','38,2 %','ok','p. 42'],['Taux de vacance','6,1 %','ok','p. 18'],['Rendement initial net','4,7 %','ok','p. 21'],['Ratio de coûts','—','no','absent du rapport'],['Couverture des intérêts','—','na','non applicable']];
 const lab={ok:'trouvé',no:'non trouvé',na:'non applicable'};
