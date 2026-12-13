@@ -1,0 +1,4 @@
+pyyaml>=6.0
+python-pptx>=1.0
+# Production uniquement (Google Sheet au lieu du CSV local) :
+# gspread>=6.0

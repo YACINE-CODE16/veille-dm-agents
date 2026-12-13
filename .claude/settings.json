@@ -1,0 +1,23 @@
+{
+  "model": "opus",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write(./data/**)",
+      "Write(./output/**)",
+      "Write(./logs/**)",
+      "Edit(./config/**)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python -m tools.sheet:*)",
+      "Bash(python -m tools.normalize:*)",
+      "Bash(python -m tools.powerbi:*)",
+      "Bash(python -m tools.build_report:*)"
+    ],
+    "deny": [
+      "Bash(rm:*)",
+      "Bash(git push:*)",
+      "Edit(./data/powerbi/**)"
+    ]
+  }
+}

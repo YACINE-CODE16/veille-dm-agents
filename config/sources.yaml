@@ -1,0 +1,36 @@
+# Sources surveillées à chaque cycle.
+# En démo, les noms et URL sont fictifs. En production, on y met les vrais magazines,
+# les pages « actualités / produits » des fabricants suivis et les sites des salons.
+
+fenetre_jours: 14          # on ne regarde que ce qui est paru depuis le dernier cycle
+
+sources:
+  - nom: MedTech Hebdo
+    type: magazine
+    url: https://medtech-hebdo.exemple/actualites
+    actif: true
+
+  - nom: Revue du Bloc
+    type: magazine
+    url: https://revue-du-bloc.exemple/produits
+    actif: true
+
+  - nom: Site Medivia
+    type: site_fabricant
+    url: https://medivia.exemple/newsroom
+    actif: true
+
+  - nom: Site CardioNord
+    type: site_fabricant
+    url: https://cardionord.exemple/fr/actualites
+    actif: true
+
+  - nom: Site Respira Systems
+    type: site_fabricant
+    url: https://respira-systems.exemple/press
+    actif: true
+
+  - nom: Salon SantéXpo (fictif)
+    type: salon
+    url: https://salon-santexpo.exemple/exposants
+    actif: true

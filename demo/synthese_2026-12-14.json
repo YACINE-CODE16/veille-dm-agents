@@ -1,0 +1,21 @@
+{
+  "titre": "Veille concurrentielle — cycle du 14 décembre 2026",
+  "points_cles": [
+    "5 nouveaux produits repérés en deux semaines, dont 4 chez les concurrents (cardiologie, ventilation, orthopédie).",
+    "CardioNord accélère en cardiologie : lancement du CardioPulse 500, montré au salon SantéXpo, et marquage CE du CardioPatch X.",
+    "Medivia lance le VitaScope M7, relayé par deux sources, et met à jour le logiciel du SonoLight 7.",
+    "Respira Systems sort l'AirFlow V3 mais retire l'AirFlow Home du marché européen.",
+    "Un nouvel entrant, NeoVital Medical, apparaît sur la surveillance patient : en attente de validation."
+  ],
+  "par_marque": {
+    "Medivia": "Lancement du VitaScope M7 (surveillance patient) et nouvelle version logicielle du SonoLight 7.",
+    "CardioNord": "Gamme cardiologie passée de 3 à 5 produits en un cycle : CardioPulse 500 et CardioPatch X.",
+    "Respira Systems": "AirFlow V3 lancé, AirFlow Home retiré en Europe : la gamme reste à 2 produits.",
+    "OrthoLine": "FlexKnee 2 présenté en avant-première au salon ; ateliers autour de l'implant FlexHip."
+  },
+  "a_surveiller": [
+    "NeoVital Medical, nouvel entrant sur les moniteurs d'entrée de gamme, face au VitaScope.",
+    "VitaScope Cloud : Medivia ouvre une catégorie logicielle (télésurveillance) absente du référentiel.",
+    "Le retrait de l'AirFlow Home laisse un espace en ventilation à domicile."
+  ]
+}

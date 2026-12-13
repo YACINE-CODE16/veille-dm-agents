@@ -1,0 +1,3 @@
+# Tous les lundis à 7 h, mais seulement les semaines paires : un cycle toutes les deux semaines.
+# Installer avec : crontab -e   (adapter le chemin du repo)
+0 7 * * 1  [ $(( $(date +\%V) \% 2 )) -eq 0 ] && /home/ubuntu/veille-dm-agents/scripts/run_cycle.sh >> /home/ubuntu/veille-dm-agents/logs/cron.log 2>&1

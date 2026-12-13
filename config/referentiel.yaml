@@ -1,0 +1,37 @@
+# Référentiel : la « vérité » sur les marques et les catégories.
+# L'agent de normalisation s'en sert pour rattacher chaque ligne brute.
+# C'est l'orchestrateur (ou l'utilisateur, via l'orchestrateur) qui le fait évoluer.
+# Marques fictives pour la démo.
+
+marques:
+  Medivia:
+    alias: [medivia, medivia healthcare, medivia sas, mdv]
+    role: representee        # marque représentée par l'entreprise
+  CardioNord:
+    alias: [cardionord, cardio nord, cardio-nord, cardionord medical]
+    role: concurrent
+  Respira Systems:
+    alias: [respira systems, respira, respirasys]
+    role: concurrent
+  OrthoLine:
+    alias: [ortholine, ortho line, ortholine group]
+    role: concurrent
+
+categories:
+  Surveillance patient:
+    alias: [monitoring, moniteur, moniteur patient, monitorage, patient monitoring]
+  Ventilation:
+    alias: [ventilateur, ventilation, respirateur, ventilation non invasive, vni]
+  Imagerie:
+    alias: [echographe, échographe, echographie, échographie, imagerie, ultrasound]
+  Cardiologie:
+    alias: [ecg, électrocardiographe, electrocardiographe, défibrillateur, defibrillateur, cardio]
+  Orthopédie:
+    alias: [orthopédie, orthopedie, implant, prothèse, prothese]
+
+types_annonce:
+  Lancement: [lancement, nouveau produit, launch, sortie]
+  Mise à jour: [mise à jour, nouvelle version, update, v2, évolution]
+  Autorisation: [marquage ce, ce, fda, autorisation, homologation]
+  Salon: [salon, stand, présentation, démonstration]
+  Retrait: [retrait, arrêt, fin de commercialisation]

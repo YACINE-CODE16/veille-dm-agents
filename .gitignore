@@ -1,0 +1,8 @@
+.env
+data/
+output/
+logs/
+demo_run/
+__pycache__/
+*.pyc
+.claude/settings.local.json
